@@ -1,5 +1,6 @@
 package ma.aymen.tp3.resource;
 import jakarta.inject.Inject;
+import jakarta.enterprise.context.RequestScoped;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;
 import jakarta.ws.rs.core.Response;
@@ -7,6 +8,7 @@ import ma.aymen.tp3.llm.GuideClient;
 
 /** Endpoints REST produisant le guide touristique JSON. */
 @Path("/guide")
+@RequestScoped
 public class GuideTouristiqueResource {
     @Inject GuideClient guide;
 
